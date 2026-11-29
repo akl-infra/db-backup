@@ -1079,19 +1079,6 @@
   "via": "discord"
  },
  {
-  "body": "Related to nrtslight. Trying to see if there is a way to make nrtshaei layouts work for me; minimal magic, heavily reliance on alting.",
-  "decided_at": "2026-11-04T16:22:53.837Z",
-  "decided_by": "184412255822020608",
-  "id": "01M6KN4ASST47AC731K1PH43ES",
-  "layout_id": "01M6KH9AJ2BMV6KK327VYD4ZB0",
-  "reason": null,
-  "review_version": 0,
-  "status": "approved",
-  "submitted_at": "2026-11-04T16:09:02.521Z",
-  "user_id": "184412255822020608",
-  "via": "discord"
- },
- {
   "body": "An easier version of the \"harlot\" layout. All of the alts are either reactive (i.e., the altered fingering is on the second key) or simple bigrams or trigrams (e.g., \"rl\" and \"it,\").",
   "decided_at": "2026-11-05T12:05:25.681Z",
   "decided_by": "134510205550592000",
@@ -1271,6 +1258,19 @@
   "status": "approved",
   "submitted_at": "2026-11-22T19:02:59.629Z",
   "user_id": "131937269681618945",
+  "via": "discord"
+ },
+ {
+  "body": "This layout is called CURE because it is the CURE to my layout hopping. \n\nCure is the result of the following:\n\n- I used to solve SFB's primarily with magic, but after a conversation with Red on the AKL Discord, I've come to agree that alting is a better tool overall than magic. Magic can only solve SFB's, but alting can solve SFB and SFS's. This forces Cure to be a rowstag layout. \n- I dislike bottom row middle position on rowstag, which forces a Nokwts fingermap. Nokwts is also amenable to / intended for alting. \n- I love thumb shift. Moreover, I want this layout to work on a standard rowstag keyboard where there isn't an abundance of thumb keys (eg Apple Magic keyboards), so this layout is intended for wide mod with thumb shift on right `cmd`. \n\nThe layout itself then is a Nokwts-style Graphite, with `m` on the top row. \n\nLastly, this layout has a large number of adaptive swaps. Alt-fingering does well at fixing SFB's and SFS's, but it cannot fix SKB's (repeats). Moreover, after my time learning Opal, I found that I loved having a repeat key on the main board. Transforming SKB's into rolls feels like alchemy. Graphite doesn't have a natural place for an on-board repeat key, however, so we achieve the same effect here with adaptive swaps. \n\nThe number of adaptive swaps looks overwhelming, but in practice, I have found them easy to learn. Most of the repeats are concentrated on the pinky (`b`, `n`, `x`, `j`), and most of them are rolls. The cognitive overhead for these have been much lower for me than SFB adaptive swaps.\n\nThis layout does have a few SFB adaptive swaps (`ph`, `sc`, `ue`, `rl`), but they are only there for my own taste and do not materially impact the layout.",
+  "decided_at": "2026-11-28T20:07:34.788Z",
+  "decided_by": "184412255822020608",
+  "id": "01M8HWA7V8DT8C34QV5CGV18E5",
+  "layout_id": "01M6KH9AJ2BMV6KK327VYD4ZB0",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-11-28T20:07:30.920Z",
+  "user_id": "184412255822020608",
   "via": "discord"
  }
 ]
