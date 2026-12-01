@@ -1072,7 +1072,7 @@
  },
  {
   "first_seen_at": "2026-09-11T16:39:55.409Z",
-  "last_seen_at": "2026-11-30T00:22:53.422Z",
+  "last_seen_at": "2026-12-01T01:03:17.080Z",
   "name": "nathrema",
   "name_source": "user",
   "user_id": "226128695377526784"
@@ -1580,6 +1580,13 @@
   "name": "rickroyale",
   "name_source": "import",
   "user_id": "348928339458785282"
+ },
+ {
+  "first_seen_at": "2026-12-01T00:49:19.266Z",
+  "last_seen_at": "2026-12-01T00:49:19.266Z",
+  "name": "349975709286006784",
+  "name_source": "client",
+  "user_id": "349975709286006784"
  },
  {
   "first_seen_at": "2026-09-11T16:39:55.409Z",
