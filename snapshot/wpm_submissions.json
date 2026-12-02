@@ -1838,5 +1838,53 @@
   "user_id": "615544216575016960",
   "via": "client:01M238JD34ZE1C0YJ15N02Y293",
   "wpm": 193
+ },
+ {
+  "decided_at": "2026-12-01T21:55:43.656Z",
+  "decided_by": "239371209202991105",
+  "id": "01M8SS1N4CMXPJN2J6PMSY04YE",
+  "layout_id": "01M2CZKXV7WD1MR841CJMEY22Z",
+  "notified_at": "2026-12-01T21:44:19.376Z",
+  "proof": "https://discord.com/channels/807843650717483049/821925719604985909/1577402889402581073",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-01T21:44:19.340Z",
+  "submitted_by": "1350318926390759504",
+  "user_id": "1350318926390759504",
+  "via": "client:01M238JD34ZE1C0YJ15N02Y293",
+  "wpm": 132
+ },
+ {
+  "decided_at": "2026-12-01T22:34:00.325Z",
+  "decided_by": "134510205550592000",
+  "id": "01M8STDTSZ8WB2J3B2D3MAVVKP",
+  "layout_id": "01M2CZEZ6CB623087PAZ178VKZ",
+  "notified_at": "2026-12-01T22:08:26.980Z",
+  "proof": "https://discord.com/channels/807843650717483049/821925719604985909/1577445955517546677",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-01T22:08:26.943Z",
+  "submitted_by": "313087398374408192",
+  "user_id": "313087398374408192",
+  "via": "client:01M238JD34ZE1C0YJ15N02Y293",
+  "wpm": 162
+ },
+ {
+  "decided_at": "2026-12-02T03:14:58.430Z",
+  "decided_by": "134510205550592000",
+  "id": "01M8TBWBXQS2FM2SM8FPCVJVY2",
+  "layout_id": "01M44N3ZRFMXHZDQGZ3SHT57XH",
+  "notified_at": "2026-12-02T03:13:29.049Z",
+  "proof": "https://discord.com/channels/807843650717483049/821925719604985909/1577522969066864830",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-02T03:13:29.015Z",
+  "submitted_by": "1204708988298461234",
+  "user_id": "1204708988298461234",
+  "via": "client:01M238JD34ZE1C0YJ15N02Y293",
+  "wpm": 141
  }
 ]
