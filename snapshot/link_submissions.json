@@ -70,5 +70,17 @@
   "submitted_at": "2026-11-14T06:09:16.970Z",
   "submitted_by": "990947281857577002",
   "url": "https://github.com/duodeath/Eclipse"
+ },
+ {
+  "decided_at": "2026-12-03T02:42:21.613Z",
+  "decided_by": "184412255822020608",
+  "id": "01M8WWFBZ96543EVRAHREF7YRE",
+  "layout_id": "01M8WFR4V670GVA2NZBJWRH47S",
+  "notified_at": "2026-12-03T02:41:57.777Z",
+  "reason": null,
+  "status": "approved",
+  "submitted_at": "2026-12-03T02:41:57.737Z",
+  "submitted_by": "1100022284879659129",
+  "url": "https://github.com/tabidots/gladkey"
  }
 ]
