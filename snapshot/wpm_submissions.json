@@ -1918,5 +1918,21 @@
   "user_id": "1471688550633308210",
   "via": "discord",
   "wpm": 63
+ },
+ {
+  "decided_at": "2026-12-03T19:35:43.729Z",
+  "decided_by": "184412255822020608",
+  "id": "01M8YPFE1XV5SSSQREBGDMM6AQ",
+  "layout_id": "01M6KH9AJ2BMV6KK327VYD4ZB0",
+  "notified_at": "2026-12-03T19:35:37.311Z",
+  "proof": "https://discord.com/channels/807843650717483049/807843766945841243/1578132497022329004",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-03T19:35:37.277Z",
+  "submitted_by": "184412255822020608",
+  "user_id": "184412255822020608",
+  "via": "client:01M238JD34ZE1C0YJ15N02Y293",
+  "wpm": 100
  }
 ]
