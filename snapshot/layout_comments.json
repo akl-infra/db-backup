@@ -559,19 +559,6 @@
   "via": "discord"
  },
  {
-  "body": "A themb layout of mine with nice sfb and sfs, used to be you-kai or something but renamed to kai for simplicity. I also have a friend by that name so that is fun. I don't remember how I got the original name though.",
-  "decided_at": "2026-10-19T01:59:11.003Z",
-  "decided_by": "184412255822020608",
-  "id": "01M58XDHDK9VYFFMA66QPFHHVZ",
-  "layout_id": "01M2CZDDZ4C2DFAYQPTAAHPG3X",
-  "reason": null,
-  "review_version": 0,
-  "status": "approved",
-  "submitted_at": "2026-10-19T01:46:32.243Z",
-  "user_id": "782784290769207336",
-  "via": "discord"
- },
- {
   "body": "Thumb t nice sfs. khai homerow.",
   "decided_at": "2026-10-19T01:59:10.046Z",
   "decided_by": "184412255822020608",
@@ -1053,6 +1040,19 @@
   "via": "discord"
  },
  {
+  "body": "best layout oat",
+  "decided_at": "2026-12-05T15:41:51.837Z",
+  "decided_by": "184412255822020608",
+  "id": "01M65KEBVJ3Y8QY5516GKRK2RK",
+  "layout_id": "01M2CZJ8D5X3WHTQ5PMMSNDXB0",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-10-30T05:10:12.082Z",
+  "user_id": "1074951680594038885",
+  "via": "discord"
+ },
+ {
   "body": "it's good, mained it for 5+ years",
   "decided_at": "2026-10-30T13:58:11.495Z",
   "decided_by": "184412255822020608",
@@ -1283,6 +1283,97 @@
   "review_version": 0,
   "status": "approved",
   "submitted_at": "2026-12-03T16:33:09.449Z",
+  "user_id": "226128695377526784",
+  "via": "discord"
+ },
+ {
+  "body": "A themb layout of mine with nice sfb and sfs but rough scissors and redirects.",
+  "decided_at": "2026-12-05T03:05:18.385Z",
+  "decided_by": "383900587877597186",
+  "id": "01M9229AQJSS5JZ4X0SZYH3WX2",
+  "layout_id": "01M2CZDDZ4C2DFAYQPTAAHPG3X",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-05T02:59:43.474Z",
+  "user_id": "782784290769207336",
+  "via": "discord"
+ },
+ {
+  "body": "Based off of koas which is an edit of kuntum_on_anabolic_steroids. kai on top row so it seemed fitting. o u/e adaptive so I can move ao stack to middle since I think its a bit much for ring. Loses non thumb rolls but worth maybe? Pretty happy with this layout besides the weird structure, vt pinky may be a bit much but the sfbs, sfs (including same key) as well as stretches and scissors are quite nice and may be worth it. also pretty good reds even if there is a lack of non thumb rolls. Also reference to a friend of mine who goes by the name kai.",
+  "decided_at": "2026-12-05T03:06:22.541Z",
+  "decided_by": "383900587877597186",
+  "id": "01M922MNR5G3WAD7FFTTV737CS",
+  "layout_id": "01M9224BSW4JYGR5NYTCH53159",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-05T03:05:55.205Z",
+  "user_id": "782784290769207336",
+  "via": "discord"
+ },
+ {
+  "body": "this is extremely good,",
+  "decided_at": "2026-12-05T14:03:18.349Z",
+  "decided_by": "184412255822020608",
+  "id": "01M92R1CTMM6HNZAXC3B6DNTBD",
+  "layout_id": "01M8Z13CW9WWEESD2RCDQ217RD",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-05T09:19:52.148Z",
+  "user_id": "226128695377526784",
+  "via": "discord"
+ },
+ {
+  "body": "I did use graphite as my main layout for a few months, and tested eclipse in parallel when i heard about it, now it's my new main layout. It's better and it did fix the \"you\" that was annoying me on graphite. This layout it's going to be at the top once more people give it a try.",
+  "decided_at": "2026-12-05T15:39:04.038Z",
+  "decided_by": "184412255822020608",
+  "id": "01M93DQ7A1KBYHDBNE47YR38KD",
+  "layout_id": "01M76XXCJXC1QJAYHW546NQFE1",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-05T15:38:47.489Z",
+  "user_id": "1185590655012057159",
+  "via": "discord"
+ },
+ {
+  "body": "Mix of kai and early-alted, seems promising.",
+  "decided_at": "2026-12-05T23:16:53.968Z",
+  "decided_by": "184412255822020608",
+  "id": "01M947XS7Z6EVCB4RKRKRZ4YTQ",
+  "layout_id": "01M947607GNR00ADSE7D4KG021",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-05T23:16:45.439Z",
+  "user_id": "782784290769207336",
+  "via": "discord"
+ },
+ {
+  "body": "slightly worse because skip @/t is too complex to calculate",
+  "decided_at": "2026-12-06T00:00:26.917Z",
+  "decided_by": "184412255822020608",
+  "id": "01M94ADAS32G8JVD2BPZ6XP7BE",
+  "layout_id": "01M8S3YYWRBDP625MR3943AQVT",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-06T00:00:12.067Z",
+  "user_id": "226128695377526784",
+  "via": "discord"
+ },
+ {
+  "body": "requires a `.` on the punc layer for sentences starting with `...`",
+  "decided_at": "2026-12-06T01:38:22.747Z",
+  "decided_by": "383900587877597186",
+  "id": "01M94FRM0H8YEVZ1DZ8GSM9X2G",
+  "layout_id": "01M9475WYYT733VK2TCMNX1EJR",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-06T01:33:44.849Z",
   "user_id": "226128695377526784",
   "via": "discord"
  }
