@@ -1998,5 +1998,53 @@
   "user_id": "1451323852658577581",
   "via": "client:01M238JD34ZE1C0YJ15N02Y293",
   "wpm": 180
+ },
+ {
+  "decided_at": "2026-12-06T16:07:03.360Z",
+  "decided_by": "184412255822020608",
+  "id": "01M96034NXP5X9W5XGXHKPW2DJ",
+  "layout_id": "01M2CZ8VXAY940J3K0NBTRYHM0",
+  "notified_at": "2026-12-06T15:38:21.281Z",
+  "proof": "https://kommodo.ai/i/bgsPICLemOUb1AtcS0NO",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-06T15:38:21.245Z",
+  "submitted_by": "1471688550633308210",
+  "user_id": "1471688550633308210",
+  "via": "client:01M238JD34ZE1C0YJ15N02Y293",
+  "wpm": 80
+ },
+ {
+  "decided_at": "2026-12-06T16:25:50.581Z",
+  "decided_by": "184412255822020608",
+  "id": "01M962B229KYJMFY1Q91EGG7E9",
+  "layout_id": "01M2CZ8VXAY940J3K0NBTRYHM0",
+  "notified_at": "2026-12-06T16:17:37.901Z",
+  "proof": "https://discord.com/channels/807843650717483049/807843766945841243/1579005965875814453",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-06T16:17:37.865Z",
+  "submitted_by": "1055236731722543154",
+  "user_id": "1055236731722543154",
+  "via": "client:01M238JD34ZE1C0YJ15N02Y293",
+  "wpm": 81
+ },
+ {
+  "decided_at": "2026-12-06T21:54:51.175Z",
+  "decided_by": "383900587877597186",
+  "id": "01M96HNBEV7DMR7AST1K26VY3B",
+  "layout_id": "01M2CZGR0RYXNCB777GPZGGBFN",
+  "notified_at": "2026-12-06T20:45:23.840Z",
+  "proof": "https://discord.com/channels/807843650717483049/807843766945841243/1579236967558807652",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-06T20:45:23.803Z",
+  "submitted_by": "1203272268449579041",
+  "user_id": "1203272268449579041",
+  "via": "client:01M238JD34ZE1C0YJ15N02Y293",
+  "wpm": 194
  }
 ]
