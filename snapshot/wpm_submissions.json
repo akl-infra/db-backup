@@ -2046,5 +2046,37 @@
   "user_id": "1203272268449579041",
   "via": "client:01M238JD34ZE1C0YJ15N02Y293",
   "wpm": 194
+ },
+ {
+  "decided_at": "2026-12-08T00:14:06.243Z",
+  "decided_by": "184412255822020608",
+  "id": "01M99FG8Y2SEJTX3ZFJCJ7T13Q",
+  "layout_id": "01M2CZBAW469YFAAGYRT8K39ZK",
+  "notified_at": "2026-12-08T00:05:23.560Z",
+  "proof": "https://discord.com/channels/807843650717483049/807843766945841243/1579649772350869586",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-08T00:05:23.522Z",
+  "submitted_by": "237981623847485451",
+  "user_id": "237981623847485451",
+  "via": "client:01M238JD34ZE1C0YJ15N02Y293",
+  "wpm": 86
+ },
+ {
+  "decided_at": "2026-12-08T02:57:57.623Z",
+  "decided_by": "184412255822020608",
+  "id": "01M99R83EA4PA0K2C2YK3YF03P",
+  "layout_id": "01M2CZ8VXAY940J3K0NBTRYHM0",
+  "notified_at": "2026-12-08T02:38:12.976Z",
+  "proof": "https://cdn.discordapp.com/attachments/807843766945841243/1579688398103248956/image.png?ex=6b18bef7&is=6b176d77&hm=ec068fe7a20aec64aec9a022ca339035aa37678b09d825d9c7767c20a47ba197",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-08T02:38:12.938Z",
+  "submitted_by": "1055236731722543154",
+  "user_id": "1055236731722543154",
+  "via": "client:01M238JD34ZE1C0YJ15N02Y293",
+  "wpm": 87
  }
 ]
