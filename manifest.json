@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-08",
-  "seq": 58106,
-  "layout_count": 4608,
-  "source_sha256": "7b8b591d745121b0bcbadb2ab58768c450d19234759afe314bac50945b664960",
-  "source_key": "dump-2026-12-08.json.gz"
+  "date": "2026-12-09",
+  "seq": 58242,
+  "layout_count": 4595,
+  "source_sha256": "3ff8107527a7c8013a264549bec4f2e8bca292e1975fea76754427e158f12b75",
+  "source_key": "dump-2026-12-09.json.gz"
 }
