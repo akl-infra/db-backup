@@ -1131,19 +1131,6 @@
   "via": "discord"
  },
  {
-  "body": "I really like how balanced this layout is in terms of the loading of the fingers, and no finger stands out particularly much. 1st percentile weighted fspeed, very rolly, low scissors and skip scissors. Almost makes me wish I had a colstag board so I could try out this layout.\n\nNot actually based on my experience with Sturdy, just a coincidence that some of the left hand is shared.\n\nMy experience with the right hand with Opaline has been very positive so  I think that will stand out as particularly nice on Sunstone too.",
-  "decided_at": "2026-11-06T12:47:09.095Z",
-  "decided_by": "134510205550592000",
-  "id": "01M6R436ZG44XQ5G0FBQ4WB7VS",
-  "layout_id": "01M2CZNXSM7Y38JV2D19HASTX8",
-  "reason": null,
-  "review_version": 0,
-  "status": "approved",
-  "submitted_at": "2026-11-06T09:47:32.208Z",
-  "user_id": "383900587877597186",
-  "via": "discord"
- },
- {
   "body": "A very fun layout to type on, at least for e200. Opaline, like Opal, is primarily optimised for the reddit corpus, ie every day typing, but it is particularly notable for e200 imo. There are essentially no bad words, every roll is felt, especially rolls with the thumb. This is the layout that convinced me of thumb rolls and thumb redirects being real. \n\nThe words that distinctly don't feel flowy are words that contain thumb redirects, though I wonder if that may just be a skill issue since I've not noticed thumb reds on my right-thumb spacing sturdy which has an extreme amount of thumb redirects. One theory that I have is that after you type a word, you slow down for a little bit, and because you've slowed down a little, you don't feel the non space redirect as much. Though, I haven't seen any proof yet that you actually slow down after each word, at least for a high speed cruising e200.\n\nThe downside of this layout, like Opal, is the right index finger, although thanks to this arrangement, and the slight punctuation difference, it's far better than Opal. Though I do recommend checking out `stand-magicthemb-v2` if you want to see a version of Opaline that has more balanced index fingers, and much of the same traits, which is achieved at the slight expense of e200, but arguably is better for Reddit and quotes.\n\nAchieved around 120wpm 60s on this layout over the course of maybe a month or something, though I am not currently practising typing of any form. I once teared up doing a test on e200 with Opaline because everything just felt right. I might just have been having a good day or something though I don't remember",
   "decided_at": "2026-11-06T12:47:13.736Z",
   "decided_by": "134510205550592000",
@@ -1375,6 +1362,19 @@
   "status": "approved",
   "submitted_at": "2026-12-06T01:33:44.849Z",
   "user_id": "226128695377526784",
+  "via": "discord"
+ },
+ {
+  "body": "I really like how balanced this layout is in terms of the loading of the fingers, and no finger stands out particularly much. 1st percentile weighted fspeed, very rolly, low scissors and skip scissors. Almost makes me wish I had a colstag board so I could try out this layout.\n\nNot actually based on Sturdy, just a coincidence that some of the left hand is shared.\n\nMy experience with the right hand with Opaline has been very positive so I think that will stand out as particularly nice on Sunstone too.",
+  "decided_at": "2026-12-19T00:55:45.051Z",
+  "decided_by": "184412255822020608",
+  "id": "01MA5WPV7W365Y0W8B1NRPHEX8",
+  "layout_id": "01M2CZNXSM7Y38JV2D19HASTX8",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-19T00:54:54.460Z",
+  "user_id": "383900587877597186",
   "via": "discord"
  }
 ]
