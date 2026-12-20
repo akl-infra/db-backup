@@ -119,5 +119,16 @@
   "pubkey": "O9vcPZNw7hrMqDw_zu83oHfkWa870tSG8FjmFl3lRiw",
   "revoked_at": null,
   "status": "active"
+ },
+ {
+  "caps": "typegg:donate",
+  "created_at": "2026-12-20T02:58:47.507Z",
+  "discord_app_id": null,
+  "id": "01MA8P6D2K26G7A6PJ0C1B14A4",
+  "name": "typegg-portal",
+  "owner_user_id": "184412255822020608",
+  "pubkey": "yUBaSAf_zXUDfQzQHzV8um7ZYT064Ed0SJfjI_0XvsM",
+  "revoked_at": null,
+  "status": "active"
  }
 ]
