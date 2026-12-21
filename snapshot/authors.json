@@ -253,7 +253,7 @@
  },
  {
   "first_seen_at": "2026-11-17T17:41:16.139Z",
-  "last_seen_at": "2026-12-20T01:38:39.685Z",
+  "last_seen_at": "2026-12-21T02:41:07.843Z",
   "name": "tabidots",
   "name_source": "user",
   "user_id": "1100022284879659129"
@@ -407,14 +407,14 @@
  },
  {
   "first_seen_at": "2026-09-11T16:39:55.409Z",
-  "last_seen_at": "2026-12-19T14:43:01.108Z",
+  "last_seen_at": "2026-12-20T17:19:53.323Z",
   "name": "yzide01",
   "name_source": "user",
   "user_id": "1203272268449579041"
  },
  {
   "first_seen_at": "2026-09-11T16:39:55.409Z",
-  "last_seen_at": "2026-12-15T04:43:07.889Z",
+  "last_seen_at": "2026-12-20T12:26:49.310Z",
   "name": "lenchog",
   "name_source": "user",
   "user_id": "1204708988298461234"
@@ -484,7 +484,7 @@
  },
  {
   "first_seen_at": "2026-12-02T14:49:06.473Z",
-  "last_seen_at": "2026-12-17T16:16:11.841Z",
+  "last_seen_at": "2026-12-20T16:28:23.437Z",
   "name": "_k4zu__",
   "name_source": "user",
   "user_id": "1241769111189586102"
@@ -862,10 +862,17 @@
  },
  {
   "first_seen_at": "2026-09-24T17:22:54.389Z",
-  "last_seen_at": "2026-12-19T05:00:53.743Z",
+  "last_seen_at": "2026-12-20T05:44:05.132Z",
   "name": "anonakl",
   "name_source": "user",
   "user_id": "1552728612510244965"
+ },
+ {
+  "first_seen_at": "2026-12-20T08:47:28.775Z",
+  "last_seen_at": "2026-12-20T12:54:29.634Z",
+  "name": "1553219842163867738",
+  "name_source": "client",
+  "user_id": "1553219842163867738"
  },
  {
   "first_seen_at": "2026-09-11T16:39:55.409Z",
@@ -918,7 +925,7 @@
  },
  {
   "first_seen_at": "2026-09-11T16:39:55.409Z",
-  "last_seen_at": "2026-12-12T13:19:59.063Z",
+  "last_seen_at": "2026-12-20T22:33:06.195Z",
   "name": "kai1349",
   "name_source": "user",
   "user_id": "168518261179154443"
@@ -967,14 +974,14 @@
  },
  {
   "first_seen_at": "2026-10-05T01:11:58.458Z",
-  "last_seen_at": "2026-12-18T07:59:47.922Z",
+  "last_seen_at": "2026-12-20T15:15:38.394Z",
   "name": "supafly208",
   "name_source": "user",
   "user_id": "181587012766138368"
  },
  {
   "first_seen_at": "2026-12-06T14:53:30.911Z",
-  "last_seen_at": "2026-12-19T08:40:12.997Z",
+  "last_seen_at": "2026-12-20T08:57:33.778Z",
   "name": "rizvanio",
   "name_source": "user",
   "user_id": "183554478383824896"
@@ -995,7 +1002,7 @@
  },
  {
   "first_seen_at": "2026-12-18T17:28:20.523Z",
-  "last_seen_at": "2026-12-18T17:28:20.523Z",
+  "last_seen_at": "2026-12-20T17:07:54.257Z",
   "name": "rendoog",
   "name_source": "user",
   "user_id": "187956737444151297"
@@ -1156,7 +1163,7 @@
  },
  {
   "first_seen_at": "2026-09-11T16:39:55.409Z",
-  "last_seen_at": "2026-12-19T18:47:48.523Z",
+  "last_seen_at": "2026-12-20T21:31:06.346Z",
   "name": "nathrema",
   "name_source": "user",
   "user_id": "226128695377526784"
@@ -1786,7 +1793,7 @@
  },
  {
   "first_seen_at": "2026-09-11T16:39:55.409Z",
-  "last_seen_at": "2026-12-19T09:32:36.775Z",
+  "last_seen_at": "2026-12-20T13:25:46.429Z",
   "name": "zak.7",
   "name_source": "user",
   "user_id": "383900587877597186"
@@ -1951,6 +1958,13 @@
   "name": "whorf",
   "name_source": "import",
   "user_id": "426851559952089088"
+ },
+ {
+  "first_seen_at": "2026-12-20T22:19:27.811Z",
+  "last_seen_at": "2026-12-20T22:19:27.811Z",
+  "name": "430692032059801600",
+  "name_source": "client",
+  "user_id": "430692032059801600"
  },
  {
   "first_seen_at": "2026-09-11T16:39:55.409Z",
@@ -2122,7 +2136,7 @@
  },
  {
   "first_seen_at": "2026-09-11T16:39:55.409Z",
-  "last_seen_at": "2026-12-19T05:58:35.502Z",
+  "last_seen_at": "2026-12-20T16:06:14.637Z",
   "name": "strawberryturtle",
   "name_source": "user",
   "user_id": "525811617473101824"
@@ -2213,7 +2227,7 @@
  },
  {
   "first_seen_at": "2026-09-11T16:39:55.409Z",
-  "last_seen_at": "2026-12-19T01:02:20.978Z",
+  "last_seen_at": "2026-12-21T03:00:27.324Z",
   "name": "reeve_.",
   "name_source": "user",
   "user_id": "581630432265895957"
@@ -2647,7 +2661,7 @@
  },
  {
   "first_seen_at": "2026-09-11T16:39:55.409Z",
-  "last_seen_at": "2026-12-19T15:00:51.313Z",
+  "last_seen_at": "2026-12-20T21:24:03.461Z",
   "name": "5quidwyrm",
   "name_source": "user",
   "user_id": "766194884095901746"
@@ -2689,7 +2703,7 @@
  },
  {
   "first_seen_at": "2026-09-11T16:39:55.409Z",
-  "last_seen_at": "2026-12-19T22:14:28.660Z",
+  "last_seen_at": "2026-12-21T00:40:17.122Z",
   "name": "mocna",
   "name_source": "user",
   "user_id": "782784290769207336"
@@ -2787,7 +2801,7 @@
  },
  {
   "first_seen_at": "2026-12-02T15:42:41.490Z",
-  "last_seen_at": "2026-12-18T16:01:05.128Z",
+  "last_seen_at": "2026-12-20T15:19:16.880Z",
   "name": "loflmfaomfgg",
   "name_source": "user",
   "user_id": "820920330684071946"
@@ -3060,14 +3074,14 @@
  },
  {
   "first_seen_at": "2026-09-11T16:39:55.409Z",
-  "last_seen_at": "2026-11-02T01:57:01.830Z",
+  "last_seen_at": "2026-12-20T13:16:43.489Z",
   "name": "drdilyor",
   "name_source": "user",
   "user_id": "990217033918586890"
  },
  {
   "first_seen_at": "2026-09-11T16:39:55.409Z",
-  "last_seen_at": "2026-12-12T17:11:22.886Z",
+  "last_seen_at": "2026-12-20T17:27:30.490Z",
   "name": "duodeath",
   "name_source": "user",
   "user_id": "990947281857577002"
