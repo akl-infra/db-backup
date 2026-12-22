@@ -2318,5 +2318,21 @@
   "user_id": "430692032059801600",
   "via": "client:01M238JD34ZE1C0YJ15N02Y293",
   "wpm": 143
+ },
+ {
+  "decided_at": "2026-12-21T07:43:44.767Z",
+  "decided_by": "383900587877597186",
+  "id": "01MABRWNBRFYRH0Z981YDCV3TD",
+  "layout_id": "01M2CZJH5JXRTEKVH1VCAXWNDB",
+  "notified_at": "2026-12-21T07:43:37.373Z",
+  "proof": "https://discord.com/channels/807843650717483049/807843766945841243/1584476142256005130",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-21T07:43:37.336Z",
+  "submitted_by": "265692323873161218",
+  "user_id": "265692323873161218",
+  "via": "client:01M238JD34ZE1C0YJ15N02Y293",
+  "wpm": 100
  }
 ]
