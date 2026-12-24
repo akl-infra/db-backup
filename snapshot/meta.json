@@ -1,13 +1,13 @@
 {
- "author_count": 447,
- "authors_modified_at": "2026-12-23T02:56:55.051Z",
- "authors_version": 935,
+ "author_count": 448,
+ "authors_modified_at": "2026-12-23T18:39:02.188Z",
+ "authors_version": 936,
  "formats": [
   "spark/1",
   "mana2/1"
  ],
- "layout_count": 4735,
- "layouts_modified_at": "2026-12-23T02:40:24.590Z",
- "revision": "2026-12-23T02:41:32.119Z",
- "seq": 59180
+ "layout_count": 4751,
+ "layouts_modified_at": "2026-12-24T02:46:39.570Z",
+ "revision": "2026-12-24T02:51:00.367Z",
+ "seq": 59270
 }
