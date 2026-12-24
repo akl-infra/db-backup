@@ -1376,5 +1376,31 @@
   "submitted_at": "2026-12-23T15:09:09.885Z",
   "user_id": "131937269681618945",
   "via": "discord"
+ },
+ {
+  "body": "my laptop adaptation of dusk, designed for easy code-switching with duchess",
+  "decided_at": "2026-12-24T03:43:10.993Z",
+  "decided_by": "383900587877597186",
+  "id": "01MAJZB0VYZYWGG983KMDE5KED",
+  "layout_id": "01MAJZ326JXV3BQRRXHFRX7SJG",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-24T02:51:00.350Z",
+  "user_id": "499778711768399872",
+  "via": "discord"
+ },
+ {
+  "body": "my derivative of dusk. Ortho thumb-alpha variant of duskette. Magic key has a rule for each letter but 90% of what I use is \"the \" after 'space' and \"nd \" after 'a'",
+  "decided_at": "2026-12-24T03:43:15.494Z",
+  "decided_by": "383900587877597186",
+  "id": "01MAJZZTBK46NNWZQ5BQ4K8FRP",
+  "layout_id": "01MAJZ2RX15W5JF2F5330ZP2DZ",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-24T03:02:21.811Z",
+  "user_id": "499778711768399872",
+  "via": "discord"
  }
 ]
