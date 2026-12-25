@@ -495,6 +495,19 @@
  },
  {
   "clean_engine": "tgg-clean/1 aklgg@7422c2971384 policy:f5ed5f84",
+  "created_at": "2026-12-24T21:42:09.361Z",
+  "donation_id": "01MAN0278CG0F067H8Q4KQN9KK",
+  "files_json": "{\"clean\":{\"bytes\":142493,\"sha256\":\"f005ead10e17b5a87bec30fad176b2719e6b647f886d111694d04a978ccbb693\"},\"raw\":{\"bytes\":32679,\"sha256\":\"70831a269ed59a4fd3b8b31d8ed31c0f65f562f2cb88b2dd8118e939fb4d5416\"}}",
+  "first_race_at": "2026-12-24T21:03:18.729Z",
+  "last_race_at": "2026-12-24T21:40:28.528Z",
+  "races": 64,
+  "segments_json": "[{\"altsMode\":\"none\",\"board\":\"ortho\",\"from\":\"2026-12-24\",\"layoutId\":\"01MA9SM28NAFH42PKK3A9NRZ60\",\"layoutRev\":1,\"to\":null}]",
+  "typegg_user_id": "uovs4mbt6kzh0ww",
+  "username": "hoshiumi",
+  "via": "client:01MA8P6D2K26G7A6PJ0C1B14A4"
+ },
+ {
+  "clean_engine": "tgg-clean/1 aklgg@7422c2971384 policy:f5ed5f84",
   "created_at": "2026-12-24T06:35:19.800Z",
   "donation_id": "01MAKC5RWCK6CFPAYS2P68QXZ6",
   "files_json": "{\"clean\":{\"bytes\":10986490,\"sha256\":\"91f1a07e57de6b2a883cf4f6e418aa56815e41777b32d6e651eefa31fea22f96\"},\"raw\":{\"bytes\":2131398,\"sha256\":\"8769b49af4141c737bb6f367bcb0984a98d00c5c46ffaa15c33a289fd23e2e96\"}}",

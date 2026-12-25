@@ -414,7 +414,7 @@
  },
  {
   "first_seen_at": "2026-09-11T16:39:55.409Z",
-  "last_seen_at": "2026-12-20T17:19:53.323Z",
+  "last_seen_at": "2026-12-24T19:54:49.221Z",
   "name": "yzide01",
   "name_source": "user",
   "user_id": "1203272268449579041"
@@ -582,7 +582,7 @@
  },
  {
   "first_seen_at": "2026-09-11T16:39:55.409Z",
-  "last_seen_at": "2026-12-24T16:14:11.671Z",
+  "last_seen_at": "2026-12-24T17:35:01.054Z",
   "name": "isa10a6er",
   "name_source": "import",
   "user_id": "1297727520518705184"
@@ -883,7 +883,7 @@
  },
  {
   "first_seen_at": "2026-09-24T17:22:54.389Z",
-  "last_seen_at": "2026-12-23T22:40:07.617Z",
+  "last_seen_at": "2026-12-25T00:29:29.703Z",
   "name": "anonakl",
   "name_source": "user",
   "user_id": "1552728612510244965"
@@ -1442,6 +1442,13 @@
   "user_id": "270881578371121152"
  },
  {
+  "first_seen_at": "2026-12-24T23:20:28.598Z",
+  "last_seen_at": "2026-12-24T23:20:28.598Z",
+  "name": "ender_pig",
+  "name_source": "user",
+  "user_id": "271740896817446918"
+ },
+ {
   "first_seen_at": "2026-11-30T20:22:19.353Z",
   "last_seen_at": "2026-11-30T20:22:19.353Z",
   "name": "272972749343948801",
@@ -1737,7 +1744,7 @@
  },
  {
   "first_seen_at": "2026-12-01T00:49:19.266Z",
-  "last_seen_at": "2026-12-23T07:56:40.579Z",
+  "last_seen_at": "2026-12-24T21:28:13.885Z",
   "name": "presently42",
   "name_source": "user",
   "user_id": "349975709286006784"
@@ -2171,7 +2178,7 @@
  },
  {
   "first_seen_at": "2026-09-11T16:39:55.409Z",
-  "last_seen_at": "2026-12-22T03:37:26.376Z",
+  "last_seen_at": "2026-12-24T21:02:10.523Z",
   "name": "strawberryturtle",
   "name_source": "user",
   "user_id": "525811617473101824"
@@ -2262,7 +2269,7 @@
  },
  {
   "first_seen_at": "2026-09-11T16:39:55.409Z",
-  "last_seen_at": "2026-12-22T19:34:56.953Z",
+  "last_seen_at": "2026-12-24T21:55:26.557Z",
   "name": "reeve_.",
   "name_source": "user",
   "user_id": "581630432265895957"
@@ -2665,6 +2672,13 @@
   "name": "tompas0x",
   "name_source": "import",
   "user_id": "749508829464494080"
+ },
+ {
+  "first_seen_at": "2026-12-24T21:50:34.994Z",
+  "last_seen_at": "2026-12-24T21:50:34.994Z",
+  "name": "ed9867",
+  "name_source": "user",
+  "user_id": "752791759972466798"
  },
  {
   "first_seen_at": "2026-09-11T16:39:55.409Z",

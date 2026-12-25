@@ -2494,5 +2494,21 @@
   "user_id": "627912342092382228",
   "via": "client:01M238JD34ZE1C0YJ15N02Y293",
   "wpm": 113
+ },
+ {
+  "decided_at": "2026-12-24T19:54:45.346Z",
+  "decided_by": "383900587877597186",
+  "id": "01MAMJ9CPPZ4V8X23HCWJ8E5N0",
+  "layout_id": "01M2CZGR0RYXNCB777GPZGGBFN",
+  "notified_at": "2026-12-24T17:41:24.355Z",
+  "proof": "https://youtu.be/p5fLDhbXuks?si=eNcTSYvmSJx1zm5e",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-24T17:41:24.310Z",
+  "submitted_by": "1203272268449579041",
+  "user_id": "1203272268449579041",
+  "via": "client:01M238JD34ZE1C0YJ15N02Y293",
+  "wpm": 199
  }
 ]
