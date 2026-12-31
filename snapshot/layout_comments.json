@@ -819,19 +819,6 @@
   "via": "discord"
  },
  {
-  "body": "I'm on layout 14 or something at this point, and opal has been my favorite so far. (Only 108wpm so far, so these observations may change as I get back to speed).  \n\n- Nokwts fingermap on the left hand is fantastic. Using it \"normally\" is comfortable, and alting anything in that triangle is intuitive.\n- Similarly, I love the RHL triangle on the right hand. It introduces redirects with vowels, but being on index mitigates that. \n- I used to think that magic on the main board was a waste of space, and it's better put on a thumb, but using opal has convinced me otherwise. The repeat functionality in particular means you roll the magic key constantly, and it feels great.\n- Rest of the board generally is very altable. \n\nI was a colstag user prior to all of this, and opal was good enough that it brought me back to rowstag (nokwts-style fingermap is not possible on colstag). \n\nDownside is mostly just the amount of work your right hand has. Magic mitigates things to a degree, but YI pinky can be a lot. I haven't had a huge issue with the RHL index usage, primarily because of them being tightly clustered in one region instead of a column.",
-  "decided_at": "2026-10-21T14:27:07.764Z",
-  "decided_by": "184412255822020608",
-  "id": "01M5FDQ46Z5ABSDRYP17DTNNXN",
-  "layout_id": "01M2CZGR0RYXNCB777GPZGGBFN",
-  "reason": null,
-  "review_version": 0,
-  "status": "approved",
-  "submitted_at": "2026-10-21T14:26:50.207Z",
-  "user_id": "184412255822020608",
-  "via": "discord"
- },
- {
   "body": "nothing else comes close",
   "decided_at": "2026-10-22T13:53:26.982Z",
   "decided_by": "184412255822020608",
@@ -1479,6 +1466,32 @@
   "status": "approved",
   "submitted_at": "2026-12-29T00:30:28.245Z",
   "user_id": "226128695377526784",
+  "via": "discord"
+ },
+ {
+  "body": "There has already been a lot of useful comments about the layout so let me try to give you a testimony from another perspective: the speedtyper's perspective.\n\nI used the Opal layout for quite some time now, achieving 204 WPM 60s on Monkeytype after 4 months of diligent practice. I can say that the layout helped me achieve this milestone very comfortably. The rolls and the magic key enable the possibility to burst through every word without stopping. If you look at one of my hand cams, you can see that I have a typing style where I try to focus on bursting each individual word as fast as possible, which is made easy with Opal. To illustrate this, the most obvious example is repeated letters like in the word \"all\". On regular layouts, I find these repeats to be very annoying after a certain speed, especially after grinding a single session for a long time. Due to these reasons, pushing Opal to 200 WPM felt easier than pushing my previous layout (Stand, high rolls layout without a magic key) to 173 WPM.\n\nFor the magic key, my take is that if you're going to learn a layout, especially if you you want to speedtype on it, you need to master that layout (have a natural feeling for where each keys are etc...) and mastering all the magic rules is far easier and will be done much sooner than mastering the layout completely. So, the mental overhead is negligible in the long term.\n\nOver all the layouts I learned, Opal is without a doubt the best layout I've ever used for speedtyping. Some of the layouts I've tried have way too much alternation (Dvorak, Night) which are annoying when pushing for very fast speeds (150 wpm +). Stand was the opposite, it is pretty rolly, but has some bad side effects due to that. Opal gets the best of multiple worlds: Graphite's balanced left hand, Stand and Kuntem's good redirections on the right hand, and overall few bad sequences.\nOpal has everything I expect from a layout adapted to speedtyping. Overall, I am very satisfied with learning Opal.",
+  "decided_at": "2026-12-30T16:07:34.919Z",
+  "decided_by": "383900587877597186",
+  "id": "01MB3V6AKF5CWJDWVQ1Q6YXP9C",
+  "layout_id": "01M2CZGR0RYXNCB777GPZGGBFN",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-30T16:05:37.519Z",
+  "user_id": "1203272268449579041",
+  "via": "discord"
+ },
+ {
+  "body": "I'm on layout 14 or something at this point, and opal has been my favorite so far. (Only 108wpm so far, so these observations may change as I get back to speed).  \n\n- Nokwts fingermap on the left hand is fantastic. Using it \"normally\" is comfortable, and alting anything in that triangle is intuitive.\n- Similarly, I love the RHL triangle on the right hand. It introduces redirects with vowels, but being on index mitigates that. \n- I used to think that magic on the main board was a waste of space, and it's better put on a thumb, but using opal has convinced me otherwise. The repeat functionality in particular means you roll the magic key constantly, and it feels great.\n- Rest of the board generally is very altable. \n\nI was a colstag user prior to all of this, and opal was good enough that it brought me back to rowstag (nokwts-style fingermap is not possible on colstag). \n\nDownside is mostly just the amount of work your right hand has. Magic mitigates things to a degree, but YI pinky can be a lot. I haven't had a huge issue with the RHL index usage; the `he* -> her` rule in particular solves a lot of the right-index SFS.",
+  "decided_at": "2026-12-30T16:08:47.636Z",
+  "decided_by": "184412255822020608",
+  "id": "01MB3VBYSD7PZV1N9RRD5BCNFP",
+  "layout_id": "01M2CZGR0RYXNCB777GPZGGBFN",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-30T16:08:42.029Z",
+  "user_id": "184412255822020608",
   "via": "discord"
  }
 ]
