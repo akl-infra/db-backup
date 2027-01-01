@@ -2766,5 +2766,53 @@
   "user_id": "1575253773779996714",
   "via": "client:01M238JD34ZE1C0YJ15N02Y293",
   "wpm": 201
+ },
+ {
+  "decided_at": "2026-12-31T22:25:15.132Z",
+  "decided_by": "184412255822020608",
+  "id": "01MB738FNERV68Y75CCSEER0JQ",
+  "layout_id": "01MAW1NAB9CMKW7KX3P317147E",
+  "notified_at": "2026-12-31T22:24:20.178Z",
+  "proof": "https://discord.com/channels/807843650717483049/821925719604985909/1588317637736144947",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-31T22:24:20.142Z",
+  "submitted_by": "766194884095901746",
+  "user_id": "766194884095901746",
+  "via": "client:01M238JD34ZE1C0YJ15N02Y293",
+  "wpm": 166
+ },
+ {
+  "decided_at": "2026-12-31T22:58:38.133Z",
+  "decided_by": "184412255822020608",
+  "id": "01MB755JEGCR633Q375RKB9QDB",
+  "layout_id": "01MAWN8APZ3GDA93T9ZHN6MJ1P",
+  "notified_at": "2026-12-31T22:57:41.875Z",
+  "proof": "https://cdn.discordapp.com/attachments/807843766945841243/1588130459856932954/Screenshot_2026-12-31_at_4.35.44_AM.png?ex=6b381dff&is=6b36cc7f&hm=a3d025abe5e1c914ed86b1b8452aeb837423da9769ad838f07c5a930e471fd16&",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-31T22:57:41.840Z",
+  "submitted_by": "990947281857577002",
+  "user_id": "990947281857577002",
+  "via": "client:01M238JD34ZE1C0YJ15N02Y293",
+  "wpm": 62
+ },
+ {
+  "decided_at": "2027-01-01T01:38:40.591Z",
+  "decided_by": "184412255822020608",
+  "id": "01MB7EAYXF6F78X0K539C0RVVY",
+  "layout_id": "01M2CZJ8D5X3WHTQ5PMMSNDXB0",
+  "notified_at": "2027-01-01T01:37:55.667Z",
+  "proof": "https://cdn.discordapp.com/attachments/1548370029920133201/1588370569609351341/image-10.webp?ex=6b3854de&is=6b37035e&hm=955de8c24057a4bfce2fa96901832cb1f13f6a6365eb3c1841142f4c3f572999&",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2027-01-01T01:37:55.631Z",
+  "submitted_by": "1531093460432584805",
+  "user_id": "1531093460432584805",
+  "via": "client:01M238JD34ZE1C0YJ15N02Y293",
+  "wpm": 238
  }
 ]

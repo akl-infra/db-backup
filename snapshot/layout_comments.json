@@ -1131,19 +1131,6 @@
   "via": "discord"
  },
  {
-  "body": "This is meant to be alted, my personal alts are in nightcore-fuzzy.\n\nThis is my main layout as of now (10 Nov 2026), and I've been on this layout for 1.5 years at this point. I arrived at the exact design of this layout through iteration (older versions being the \"inky-night\" line of layouts).",
-  "decided_at": "2026-11-10T13:55:52.605Z",
-  "decided_by": "239371209202991105",
-  "id": "01M72D5KP5CWKR22BN8YR0SG4D",
-  "layout_id": "01M2CZFRBX5FMWX8J4SK7WH0JJ",
-  "reason": null,
-  "review_version": 0,
-  "status": "approved",
-  "submitted_at": "2026-11-10T09:38:32.261Z",
-  "user_id": "766194884095901746",
-  "via": "discord"
- },
- {
   "body": "a theoretically optimized keyboard layout for dumb phones (where you press a key multiple times to access different letters)",
   "decided_at": "2026-11-12T01:21:14.987Z",
   "decided_by": "184412255822020608",
@@ -1492,6 +1479,84 @@
   "status": "approved",
   "submitted_at": "2026-12-30T16:08:42.029Z",
   "user_id": "184412255822020608",
+  "via": "discord"
+ },
+ {
+  "body": "I'm a big fan of this one. Used it as inspiration for my own layout and magic system, with a few key differences, because \"LR\" thumb and \"$#\" index bother me a little (the alts bother me too + I can handle a few more magic rules), but otherwise, it's a 9/10 magic layout in my book. Cheers!",
+  "decided_at": "2026-12-31T03:21:43.944Z",
+  "decided_by": "184412255822020608",
+  "id": "01MB51P88DVW4EQMF0VDD5JFVE",
+  "layout_id": "01M2CZ58HJMYY4WGF48T5VTSFP",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-31T03:18:25.293Z",
+  "user_id": "277112108955729932",
+  "via": "discord"
+ },
+ {
+  "body": "The first optimised layout I actually fell in love with. Sure, it has some flaws, especially on colstag, but there's some easy ways around it. I think the most important thing people need to know about this layout is that it benefits greatly from magic and skipmagic keys (not specifically repeat rules only). The second most important thing is that there's a few really nice alt-fingers on it :) worth exploring them",
+  "decided_at": "2026-12-31T03:27:34.340Z",
+  "decided_by": "184412255822020608",
+  "id": "01MB526JZJ0VT39JBSB4V070GE",
+  "layout_id": "01M2CZFHY6MC7JBXYMCCXMXH87",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-31T03:27:20.562Z",
+  "user_id": "277112108955729932",
+  "via": "discord"
+ },
+ {
+  "body": "I think the comments (and the layout) are a bit of a meme. The layout is rather dated and there should be no reason for anyone to try and learn it. While it's definitely a slight upgrade over QWERTY, in 2027 there are infinitely better layouts to choose from...\n\nFortunately, I only spent around 5 years using it (Reached 150wpm with it like 8 years ago I think). I love optimising and programming so I couldn't really stick with it for any longer. Let's leave this layout in the past okay?\n\nDvorak only belongs in history books now.",
+  "decided_at": "2026-12-31T03:38:51.296Z",
+  "decided_by": "184412255822020608",
+  "id": "01MB52VGXNCXVH7QJ628G84TTH",
+  "layout_id": "01M2CZ9GC6EJZ7WSK4Y7KCZN6N",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-31T03:38:46.581Z",
+  "user_id": "277112108955729932",
+  "via": "discord"
+ },
+ {
+  "body": "a simple and very good magic layout 10/10 recommend",
+  "decided_at": "2026-12-31T03:48:17.196Z",
+  "decided_by": "134510205550592000",
+  "id": "01MB52YVEDTSR3MWC50QZXQ2MQ",
+  "layout_id": "01M2CZQENRRK3XHQ8SJNZ9ZAZ1",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-31T03:40:35.661Z",
+  "user_id": "277112108955729932",
+  "via": "discord"
+ },
+ {
+  "body": "This is meant to be alted, my personal alts are in nightcore-fuzzy.\n\nThis is my main layout as of now (10 Nov 2026), and I've been on this layout for 1.5 years at this point. I arrived at the exact design of this layout through iteration (older versions being the \"inky-night\" line of layouts).\n\nEDIT (31 Dec 2026): I've begin learning a descendant of this layout called rewindtime on 27 Dec 2026. It is basically the same layout but retrofitted with a repeat key. I still stand by what I said about nightcore, and I still really like it, it's just that SKBs are becoming more of a big deal since I got faster and I think it's time I fixed them.",
+  "decided_at": "2026-12-31T12:35:27.353Z",
+  "decided_by": "239371209202991105",
+  "id": "01MB60082QBBHD4TDAHHZFBQTE",
+  "layout_id": "01M2CZFRBX5FMWX8J4SK7WH0JJ",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-31T12:08:10.071Z",
+  "user_id": "766194884095901746",
+  "via": "discord"
+ },
+ {
+  "body": "The sequel to nightcore. This layout trades some comfort ('d' position) for a repeat key, and it was made as a response to the recent tgg.akl.gg data showing that SKBs are the slowest type of trigram (alternations come next).\nI switched to this on 27 Dec 2026, and due to its similarity with nightcore I was able to get up to speed quite quickly. I will leave some more thoughts here once I fully explore this layout (on quotes as well, I am mostly doing e200 now).",
+  "decided_at": "2026-12-31T22:32:14.129Z",
+  "decided_by": "184412255822020608",
+  "id": "01MB73N8TRN5XB1RN1CWM8WVHT",
+  "layout_id": "01MAW1NAB9CMKW7KX3P317147E",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2026-12-31T22:31:19.128Z",
+  "user_id": "766194884095901746",
   "via": "discord"
  }
 ]
