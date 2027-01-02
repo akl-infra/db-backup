@@ -1144,19 +1144,6 @@
   "via": "discord"
  },
  {
-  "body": "This is the best layout I've made. The reason I've made so many and swapped so frequently is I've been searching for the things that make layouts uncomfortable for me, and this has been difficult to identify. I optimize primarily for speed.\n\nIn the end, I think this sums it up:\n1. High SFS/LSS indexes are uncomfortable and limit speed. Alts bringing the middle finger onto index keys being the main contributor.\n2. The main stat to optimize for is SFS.\n3. SFBs can be mitigated through various means, so they aren't a high priority when optimizing. <0.6% feels comfortable without being overbearing.\n5. LSS is important for speed, moreso than VSS.\n6. 1U scissors are uncomfortable but not a limiting factor.\n7. The second stat to optimize for is 2U scissors.\n8. Finger balance is important. Hand balance is too, but less so.\n9. Thumb alpha is initially foreign, but is necessary for full optimization.\n10. Low movement, high usage pinkies.\n11. WFSpeed is useful only to guage hand balance. Ideally they are the exact same. Even better if each finger is the same. Pinkies a little less. Middles a little more.\n12. Fatfingering is fine for infrequent bigrams, but too much is disruptive to flow.\n13. Rolls feel nice but aren't necessary.\n14. Alternation is extremely personal. Some people are limited by it, others are not.\n\nThese are what I had in mind when creating Amber. As for proof of these things, it's more of a vibe. I'm excited to learn.",
-  "decided_at": "2026-11-17T04:07:02.390Z",
-  "decided_by": "184412255822020608",
-  "id": "01M7K87H1858YP8MWBMKRW8BZK",
-  "layout_id": "01M6G0YFMR68ZMA72EHKRKW4HH",
-  "reason": null,
-  "review_version": 0,
-  "status": "approved",
-  "submitted_at": "2026-11-16T22:39:17.544Z",
-  "user_id": "226128695377526784",
-  "via": "discord"
- },
- {
   "body": "my favorite of the non-thumb alpha layouts I've made",
   "decided_at": "2026-11-17T09:50:58.556Z",
   "decided_by": "184412255822020608",
@@ -1352,19 +1339,6 @@
   "via": "discord"
  },
  {
-  "body": "This is my magnum opus. \n\nGenerated prioritizing stats that affect typing speed the most. SFB, Indexless redirects, Indexless & SFS, Alt & SFS, and SFS were penalized. 3-rolls, SRAF, and non-pinky stretches were rewarded. Adaptives were chosen following roughly the same priority.\n\nI'm learning Dark right now.",
-  "decided_at": "2026-12-28T05:36:37.345Z",
-  "decided_by": "184412255822020608",
-  "id": "01MAXJCYD67G6JVCTQ3GQ5CWK1",
-  "layout_id": "01M897ANZFXWCSBZAJS2GTNBNK",
-  "reason": null,
-  "review_version": 0,
-  "status": "approved",
-  "submitted_at": "2026-12-28T05:36:30.630Z",
-  "user_id": "226128695377526784",
-  "via": "discord"
- },
- {
   "body": "I've only just began learning this layout but I truly feel like I have stumbled upon the best layout that has ever been made, and ever will be made. The kind of layout that gets written about in history books. The kind of layout that gets unanimously chosen to replace Qwerty as the new world-wide standardized keyboard layout simply due to its extreme optimization. The kind of layout that will unite all typists, slow or fast, to reach our fullest untethered potential. This layout is known as Thorn.",
   "decided_at": "2026-12-28T10:48:42.337Z",
   "decided_by": "239371209202991105",
@@ -1557,6 +1531,19 @@
   "status": "approved",
   "submitted_at": "2026-12-31T22:31:19.128Z",
   "user_id": "766194884095901746",
+  "via": "discord"
+ },
+ {
+  "body": "I am now a practitioner of dark magic.\n\nGenerated prioritizing stats that affect typing speed the most. SFB, Indexless redirects, Indexless & SFS, Alt & SFS, and SFS were penalized. 3-rolls, SRAF, and non-pinky stretches were rewarded. Adaptives were chosen following roughly the same priority.\n\nThumb i, I think, is superior to e because e has issues with spacegrams and SKS. E also requires involving the thumb with repeat. i, on the other hand, is low usage, has lower rolls, no spacegram issues, and no repeats. Finally, putting e on the board turns thumb rolls into finger rolls at the cost of higher non-thumb alternation. This increases the SRAF ceiling substantially.",
+  "decided_at": "2027-01-01T18:02:22.760Z",
+  "decided_by": "134510205550592000",
+  "id": "01MB92PX47Q0VR28YP85EE0E23",
+  "layout_id": "01M897ANZFXWCSBZAJS2GTNBNK",
+  "reason": null,
+  "review_version": 0,
+  "status": "approved",
+  "submitted_at": "2027-01-01T16:53:12.967Z",
+  "user_id": "226128695377526784",
   "via": "discord"
  }
 ]
